@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server for MySQL databases, including support for AWS RDS and other cloud MySQL instances. This server provides comprehensive database management capabilities through a standardized MCP interface.
 
+<a href="https://glama.ai/mcp/servers/@sajithrw/mcp-mysql">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@sajithrw/mcp-mysql/badge" alt="MySQL Server MCP server" />
+</a>
+
 > 📋 **Quick Start for VS Code Users:** See [VSCODE_SETUP.md](VSCODE_SETUP.md) for step-by-step VS Code and GitHub Copilot integration instructions.
 
 ## Features
